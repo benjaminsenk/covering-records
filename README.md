@@ -13,7 +13,8 @@ the **live** table at the time of the check and passes an independent exact veri
 |---|---|
 | La Jolla Covering Repository | Tools ready; site not reachable from the compute environment (Dec 2026), so no controls against the live table yet |
 | codetables.de (Grassl) | Active: searching small-dimension gaps over GF(5), GF(7), GF(8), GF(9) |
-| Packomania, Cambridge Cluster Database | Not started |
+| Packomania (triangle `crt`) | 5 verified packings above the published table, but probably duplicates of submissions in the maintainer's pending queue (see `packomania-crt/`) |
+| Cambridge Cluster Database (Z1) | 3 verified minima below the CCD, but N = 74, 75 were already reported publicly in Oct 2026 and N = 76 was beaten (see `ccd-z1/`) |
 
 ## Tools (`tools/`)
 
@@ -23,6 +24,8 @@ the **live** table at the time of the check and passes an independent exact veri
 | `verify_cover.py` | Independent exact check that every t-subset is covered |
 | `proj_sa.c` | Local search for an [n,k,d]_q code as n points of PG(k−1,q) with ≤ n−d on every hyperplane |
 | `orbit_sa.c` | Same, but the point set is required to be invariant under a cyclic subgroup of a Singer cycle (search over orbits) |
+| `pack_bh.c`, `verify_packing.py` | Circle-packing basin hopping; exact rational-arithmetic packing check |
+| `dz_bh.c`, `verify_cluster.py` | Basin hopping for Dzugutov / modified Dzugutov / Z1 clusters; independent energy, gradient and Hessian check |
 | `verify_code.py` | Independent exact check of a linear code: rank, and the full weight distribution by enumerating all q^k codewords, using the `galois` library for field arithmetic (not the search code's arithmetic) |
 
 Field representation used in generator-matrix files: for prime q, residues mod q; GF(4), GF(8): bit
