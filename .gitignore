@@ -1,0 +1,5 @@
+*.o
+proj_sa
+orbit_sa
+cover_sa
+__pycache__/
